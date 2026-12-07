@@ -2,181 +2,204 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://giordanopatente.it/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://giordanopatente.it/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://giordanopatente.it/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://giordanopatente.it/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://giordanopatente.it/"/>
+    <loc>https://giordanopatente.com/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://giordanopatente.com/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://giordanopatente.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://giordanopatente.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://giordanopatente.com/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://giordanopatente.it/chi-siamo.html</loc>
+    <loc>https://giordanopatente.com/chi-siamo.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://giordanopatente.it/procedura.html</loc>
+    <loc>https://giordanopatente.com/procedura.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://giordanopatente.it/faq.html</loc>
+    <loc>https://giordanopatente.com/faq.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://giordanopatente.it/contact.html</loc>
+    <loc>https://giordanopatente.com/contact.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://giordanopatente.it/galleria.html</loc>
+    <loc>https://giordanopatente.com/galleria.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-b.html</loc>
+    <loc>https://giordanopatente.com/patente-b.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-am.html</loc>
+    <loc>https://giordanopatente.com/patente-am.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-a1.html</loc>
+    <loc>https://giordanopatente.com/patente-a1.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-a2.html</loc>
+    <loc>https://giordanopatente.com/patente-a2.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-a-senza-limiti.html</loc>
+    <loc>https://giordanopatente.com/patente-a-senza-limiti.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-b1.html</loc>
+    <loc>https://giordanopatente.com/patente-b1.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-b96.html</loc>
+    <loc>https://giordanopatente.com/patente-b96.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-be.html</loc>
+    <loc>https://giordanopatente.com/patente-be.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-c1.html</loc>
+    <loc>https://giordanopatente.com/patente-c1.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-c1e.html</loc>
+    <loc>https://giordanopatente.com/patente-c1e.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-c.html</loc>
+    <loc>https://giordanopatente.com/patente-c.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-ce.html</loc>
+    <loc>https://giordanopatente.com/patente-ce.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-d1.html</loc>
+    <loc>https://giordanopatente.com/patente-d1.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-d1e.html</loc>
+    <loc>https://giordanopatente.com/patente-d1e.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-d.html</loc>
+    <loc>https://giordanopatente.com/patente-d.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-de.html</loc>
+    <loc>https://giordanopatente.com/patente-de.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-cqc-persone.html</loc>
+    <loc>https://giordanopatente.com/patente-cqc-persone.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-cqc-merci.html</loc>
+    <loc>https://giordanopatente.com/patente-cqc-merci.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-cqc-estensione.html</loc>
+    <loc>https://giordanopatente.com/patente-cqc-estensione.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://giordanopatente.it/inizia.html</loc>
+    <loc>https://giordanopatente.com/inizia.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://giordanopatente.it/informazioni.html</loc>
+    <loc>https://giordanopatente.com/informazioni.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-nautica-12m-motore.html</loc>
+    <loc>https://giordanopatente.com/patente-nautica-12m-motore.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://giordanopatente.com/patente-nautica-12m-vela.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://giordanopatente.com/patente-nautica-illimitata.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://giordanopatente.com/patente-nautica-senza-limiti.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://giordanopatente.com/combinazione-moto-auto.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-nautica-12m-vela.html</loc>
+    <loc>https://giordanopatente.com/combinazione-mezzo-pesante-cqc.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-nautica-illimitata.html</loc>
+    <loc>https://giordanopatente.com/combinazione-ciclomotore-auto.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://giordanopatente.it/patente-nautica-senza-limiti.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://giordanopatente.it/combinazione-moto-auto.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://giordanopatente.it/combinazione-mezzo-pesante-cqc.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://giordanopatente.it/combinazione-ciclomotore-auto.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://giordanopatente.it/perche.html</loc>
+    <loc>https://giordanopatente.com/perche.html</loc>
     <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

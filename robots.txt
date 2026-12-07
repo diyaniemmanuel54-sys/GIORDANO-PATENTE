@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://giordanopatente.it/sitemap.xml
+Sitemap: https://giordanopatente.com/sitemap.xml
