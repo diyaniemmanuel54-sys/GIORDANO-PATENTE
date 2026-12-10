@@ -18,7 +18,7 @@
     it: {
       'nav.home': 'Home', 'nav.about': 'Chi siamo', 'nav.why': 'Perché noi',
       'nav.prices': 'Prezzi', 'nav.procedure': 'La procedura', 'nav.informations': 'Informazioni',
-      'procedure.h1': "SVOLGIMENTO DELLA PROCEDURA",
+      'procedure.h1': "La procedura per la <em>patente di guida in Italia</em> in 6 fasi",
       'procedure.desc': "Dalla ricezione del fascicolo alla fine della procedura del documento fisico a casa vostra, ecco come Giordano Patente orchestra le 6 fasi normative di una richiesta di patente di guida conforme alla direttiva europea 2006/126/CE.", 'nav.faq': 'FAQ', 'nav.gallery': 'Galleria', 'nav.contact': 'Contatti', 'nav.book': 'Inizia',
       'nav.lang.label': 'Lingua',
       'hero.eyebrow': 'PATENTE DI GUIDA IN 7 GIORNI',
@@ -3141,7 +3141,7 @@
       'title.permis_nautique_sans_limites': 'Patente nautica senza limiti vela | Giordano',
       'title.permis_nautique_unlimited': 'Patente nautica senza limiti motore | Giordano',
       'title.pourquoi': 'Perché noi — Giordano Patente',
-      'title.procedure': 'Svolgimento del processo — Giordano Patente',
+      'title.procedure': 'Procedura patente di guida in Italia — Giordano Patente',
       'opt.b_voiture': 'B — Auto (800 €)',
       'opt.a_moto': "A — Moto",
       'opt.am_cyclo': 'AM — Ciclomotore (dai 14 anni)',
