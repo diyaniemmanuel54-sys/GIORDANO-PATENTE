@@ -1122,6 +1122,40 @@ body.paymodal-open { overflow: hidden; }
         paymodal.setAttribute('aria-hidden', 'true');
         document.body.classList.remove('paymodal-open');
       }
+      // --- Fenêtre de confirmation : la procédure a-t-elle été lue ? ---
+      var readconfirm = document.getElementById('readconfirm');
+      var readconfirmYes = document.getElementById('readconfirmYes');
+      var readconfirmNo = document.getElementById('readconfirmNo');
+      var readconfirmClose = document.getElementById('readconfirmClose');
+
+      function openReadConfirm() {
+        if (!selected) return;
+        readconfirm.classList.add('is-visible');
+        readconfirm.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('paymodal-open');
+        if (readconfirmYes) readconfirmYes.focus();
+      }
+      function closeReadConfirm() {
+        readconfirm.classList.remove('is-visible');
+        readconfirm.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('paymodal-open');
+      }
+      if (readconfirm) {
+        readconfirmClose.addEventListener('click', closeReadConfirm);
+        readconfirm.addEventListener('click', function(e) {
+          if (e.target === readconfirm) closeReadConfirm();
+        });
+        // Option 1 : oui, j'ai lu -> on poursuit vers le paiement
+        readconfirmYes.addEventListener('click', function() {
+          closeReadConfirm();
+          openPayModal();
+        });
+        // Option 2 : non -> on ouvre la page de la procédure
+        readconfirmNo.addEventListener('click', function() {
+          window.location.href = 'procedura.html';
+        });
+      }
+
       function proceedToPayment(method) {
         if (!selected) return;
         var methodLabel = method === 'iban' ? 'Bonifico IBAN' : 'PostePay';
@@ -1164,7 +1198,9 @@ body.paymodal-open { overflow: hidden; }
         });
       });
       document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && paymodal.classList.contains('is-visible')) closePayModal();
+        if (e.key !== 'Escape') return;
+        if (readconfirm && readconfirm.classList.contains('is-visible')) { closeReadConfirm(); return; }
+        if (paymodal.classList.contains('is-visible')) closePayModal();
       });
 
       function getCardName(card) {
@@ -1201,7 +1237,7 @@ body.paymodal-open { overflow: hidden; }
 
       ctaEl.addEventListener('click', function(e) {
         e.preventDefault();
-        if (selected) openPayModal();
+        if (selected) openReadConfirm();
       });
 
       document.querySelectorAll('.cat-card, .combo-mini').forEach(function(card) {
@@ -1238,6 +1274,43 @@ body.paymodal-open { overflow: hidden; }
       });
     })();
   </script>
+
+<div class="paymodal-backdrop" id="readconfirm" role="dialog" aria-modal="true" aria-labelledby="readconfirm-title" aria-hidden="true">
+  <div class="paymodal readconfirm">
+    <div class="paymodal-header">
+      <button type="button" class="paymodal-close" id="readconfirmClose" aria-label="Chiudi">&times;</button>
+      <h2 id="readconfirm-title">Prima di continuare</h2>
+      <p>Hai letto la procedura per la patente di guida in Italia? Ti consigliamo di leggerla prima di versare l'acconto di 100 €.</p>
+    </div>
+    <div class="readconfirm-body">
+      <button type="button" class="readconfirm-btn is-primary" id="readconfirmYes">Sì, ho letto — continua</button>
+      <button type="button" class="readconfirm-btn is-secondary" id="readconfirmNo">No, leggi la procedura</button>
+    </div>
+  </div>
+</div>
+
+<style>
+/* ---------- fenêtre de confirmation lecture de la procédure ---------- */
+.paymodal.readconfirm { max-width: 520px; width: 100%; }
+.readconfirm-body { padding: 22px 32px 30px; display: flex; flex-direction: column; gap: 12px; }
+.readconfirm-btn {
+  display: block; width: 100%; padding: 15px 20px; border-radius: 2px;
+  font-family: 'Work Sans', sans-serif; font-size: 15px; font-weight: 600;
+  cursor: pointer; border: 1px solid transparent; text-align: center;
+  transition: background .18s ease, color .18s ease, border-color .18s ease;
+}
+.readconfirm-btn.is-primary { background: #1c2023; color: #f6f3ec; }
+.readconfirm-btn.is-primary:hover { background: #000; }
+.readconfirm-btn.is-secondary { background: transparent; color: #1c2023; border-color: rgba(28, 32, 35, .25); }
+.readconfirm-btn.is-secondary:hover { border-color: #1c2023; background: rgba(28, 32, 35, .05); }
+.readconfirm-btn:focus-visible { outline: 2px solid #e5a02f; outline-offset: 2px; }
+[data-dark="true"] .readconfirm-btn.is-primary { background: #e5a02f; color: #1c2023; }
+[data-dark="true"] .readconfirm-btn.is-secondary { color: #f6f3ec; border-color: rgba(246, 243, 236, .3); }
+[data-dark="true"] .readconfirm-btn.is-secondary:hover { background: rgba(246, 243, 236, .08); border-color: #f6f3ec; }
+@media (max-width: 560px) {
+  .readconfirm-body { padding: 18px 20px 24px; }
+}
+</style>
 
 </body>
 </html>
