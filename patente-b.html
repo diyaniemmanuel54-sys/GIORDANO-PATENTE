@@ -384,6 +384,39 @@
 [data-dark="true"] .seo-faq p{color:#c4c0b6;}
 [data-dark="true"] .seo-related{background:rgba(229,160,47,0.1);}
 [data-dark="true"] .seo-related a{color:#e5a02f;}
+.cat-photo {
+  margin: 34px auto;
+  max-width: 940px;
+  padding: 0;
+}
+.cat-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  box-shadow: 0 22px 48px -30px rgba(28, 32, 35, .55);
+}
+.cat-photo figcaption {
+  margin-top: 12px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  letter-spacing: .02em;
+  color: #6a6255;
+  text-align: center;
+}
+.cat-photo-hero {
+  max-width: 1120px;
+  padding: 0 6vw;
+  margin: 40px auto 8px;
+}
+.cat-photo-hero img { box-shadow: 0 26px 56px -34px rgba(28, 32, 35, .6); }
+[data-dark="true"] .cat-photo figcaption { color: #a8a294; }
+@media (max-width: 640px) {
+  .cat-photo { margin: 24px auto; }
+  .cat-photo-hero { padding: 0 5vw; margin-top: 26px; }
+  .cat-photo figcaption { font-size: 11.5px; }
+}
 </style>
 </head>
 <body>
@@ -434,6 +467,11 @@
     </div>
   </div>
 </header>
+
+<figure class="cat-photo cat-photo-hero">
+  <img src="images/patente-b-scuola-guida.jpg" alt="Auto della scuola guida con allievo al volante in una via italiana, coni arancioni e segnale di parcheggio per la patente B" width="1248" height="832" loading="eager" fetchpriority="high" decoding="async">
+  <figcaption>Patente B: l'auto fino a 3,5 tonnellate, la categoria più richiesta</figcaption>
+</figure>
 
 <div class="sub-tabs-wrap">
         <p class="sub-tabs-label" data-i18n="cat.tabs.label">Scegli la sottocategoria</p>
@@ -572,6 +610,10 @@
         <p class="tl-desc" data-i18n="u.presentation_a_l_examen_de_la_motorisation_civile_">Presentazione all'esame della Motorizzazione Civile. Patente rilasciata entro 7 giorni in caso di successo.</p>
       </div>
   </div>
+<figure class="cat-photo">
+  <img src="images/patente-b-guida-citta.jpg" alt="Allievo al volante con l'istruttore di scuola guida accanto, durante una lezione in citta per la patente B" width="1248" height="832" loading="lazy" decoding="async">
+  <figcaption>Guida in città e su strada, con lo stesso istruttore dall'inizio alla fine</figcaption>
+</figure>
 </section>
 
 <section class="cat-section">
@@ -682,6 +724,11 @@
     <li>Rimorchio fino a 750 kg (oltre, serve la B96 o la BE)</li>
     <li>Guida in Italia e in tutti i Paesi UE</li>
   </ul>
+  <figure class="cat-photo">
+  <img src="images/patente-b-consegna.jpg" alt="Ragazza che mostra la patente B appena consegnata davanti a un'autoscuola, con la madre accanto" width="1248" height="832" loading="lazy" decoding="async">
+  <figcaption>Patente consegnata: il traguardo dopo un percorso seguito passo per passo</figcaption>
+</figure>
+
   <p class="seo-lead">Con la patente B si guida anche un furgone leggero, un camper entro i limiti di massa e molti veicoli commerciali usati ogni giorno per lavoro. È inoltre la base da cui partire per le estensioni professionali: B96, BE, C1 e C, tutte disponibili nel nostro catalogo.</p>
   <h3 class="seo-h3">Requisiti e documenti</h3>
   <ul class="seo-list">
