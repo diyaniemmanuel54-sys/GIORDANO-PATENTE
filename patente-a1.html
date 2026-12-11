@@ -384,6 +384,39 @@
 [data-dark="true"] .seo-faq p{color:#c4c0b6;}
 [data-dark="true"] .seo-related{background:rgba(229,160,47,0.1);}
 [data-dark="true"] .seo-related a{color:#e5a02f;}
+.cat-photo {
+  margin: 34px auto;
+  max-width: 940px;
+  padding: 0;
+}
+.cat-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  box-shadow: 0 22px 48px -30px rgba(28, 32, 35, .55);
+}
+.cat-photo figcaption {
+  margin-top: 12px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  letter-spacing: .02em;
+  color: #6a6255;
+  text-align: center;
+}
+.cat-photo-hero {
+  max-width: 1120px;
+  padding: 0 6vw;
+  margin: 40px auto 8px;
+}
+.cat-photo-hero img { box-shadow: 0 26px 56px -34px rgba(28, 32, 35, .6); }
+[data-dark="true"] .cat-photo figcaption { color: #a8a294; }
+@media (max-width: 640px) {
+  .cat-photo { margin: 24px auto; }
+  .cat-photo-hero { padding: 0 5vw; margin-top: 26px; }
+  .cat-photo figcaption { font-size: 11.5px; }
+}
 </style>
 </head>
 <body>
@@ -434,6 +467,11 @@
     </div>
   </div>
 </header>
+
+<figure class="cat-photo cat-photo-hero">
+  <img src="images/patente-a1-125cc.jpg" alt="Due ragazzi sedicenni con una moto 125cc e uno scooter Vespa su una strada panoramica toscana, pronti per la patente A1" width="1248" height="832" loading="eager" fetchpriority="high" decoding="async">
+  <figcaption>Patente A1: moto fino a 125 cc e 11 kW, la prima vera moto a 16 anni</figcaption>
+</figure>
 
 <div class="sub-tabs-wrap">
         <p class="sub-tabs-label" data-i18n="cat.tabs.label">Scegli la sottocategoria</p>
@@ -582,6 +620,10 @@
         <p class="tl-desc" data-i18n="u.presentation_a_l_examen_moto_de_la_motorisation_ci">Presentazione all'esame Moto della Motorizzazione Civile. Patente rilasciata in caso di successo.</p>
       </div>
   </div>
+<figure class="cat-photo">
+  <img src="images/patente-a1-lezione-pratica.jpg" alt="Lezione pratica per la patente A1 con istruttore della scuola guida, coni arancioni e moto 125cc sul percorso d'esame" width="1248" height="832" loading="lazy" decoding="async">
+  <figcaption>Lezioni pratiche sul percorso d'esame, con istruttore autorizzato</figcaption>
+</figure>
 </section>
 
 <section class="cat-section">
