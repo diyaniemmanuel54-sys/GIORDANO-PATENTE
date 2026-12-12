@@ -384,6 +384,39 @@
 [data-dark="true"] .seo-faq p{color:#c4c0b6;}
 [data-dark="true"] .seo-related{background:rgba(229,160,47,0.1);}
 [data-dark="true"] .seo-related a{color:#e5a02f;}
+.cat-photo {
+  margin: 34px auto;
+  max-width: 940px;
+  padding: 0;
+}
+.cat-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  box-shadow: 0 22px 48px -30px rgba(28, 32, 35, .55);
+}
+.cat-photo figcaption {
+  margin-top: 12px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  letter-spacing: .02em;
+  color: #6a6255;
+  text-align: center;
+}
+.cat-photo-hero {
+  max-width: 1120px;
+  padding: 0 6vw;
+  margin: 40px auto 8px;
+}
+.cat-photo-hero img { box-shadow: 0 26px 56px -34px rgba(28, 32, 35, .6); }
+[data-dark="true"] .cat-photo figcaption { color: #a8a294; }
+@media (max-width: 640px) {
+  .cat-photo { margin: 24px auto; }
+  .cat-photo-hero { padding: 0 5vw; margin-top: 26px; }
+  .cat-photo figcaption { font-size: 11.5px; }
+}
 </style>
 </head>
 <body>
@@ -434,6 +467,11 @@
     </div>
   </div>
 </header>
+
+<figure class="cat-photo cat-photo-hero">
+  <img src="images/patente-nautica-12m-motore-consegna.jpg" alt="Allievo che mostra la patente nautica entro 12 miglia davanti alla scuola nautica, accanto all'istruttore e a un motoscafo della scuola" width="1248" height="832" loading="eager" fetchpriority="high" decoding="async">
+  <figcaption>Patente nautica entro 12 miglia: la licenza per navigare a motore lungo la costa</figcaption>
+</figure>
 
 <div class="sub-tabs-wrap">
         <p class="sub-tabs-label" data-i18n="cat.tabs.label">Scegli la sottocategoria</p>
@@ -582,6 +620,10 @@
         <p class="tl-desc" data-i18n="u.carte_officielle_de_conducteur_nautique_valable_10">Carta ufficiale di conduttore nautico, valida 10 anni.</p>
       </div>
   </div>
+<figure class="cat-photo">
+  <img src="images/patente-nautica-12m-motore-formazione.jpg" alt="Allievo e istruttore con giubbotti salvagente che studiano la carta nautica a bordo del motoscafo della scuola nautica" width="1248" height="832" loading="lazy" decoding="async">
+  <figcaption>La preparazione sulla carta nautica: rotta, rilevamenti e sicurezza a bordo</figcaption>
+</figure>
 </section>
 
 <section class="cat-section">
@@ -691,6 +733,11 @@
     <li>Imbarcazioni da diporto a motore</li>
     <li>Uso ricreativo e pesca sportiva entro il limite consentito</li>
   </ul>
+  <figure class="cat-photo">
+    <img src="images/patente-nautica-12m-motore-esame-pratico.jpg" alt="Motoscafo della scuola nautica in navigazione durante la prova d'esame entro 12 miglia, con l'esaminatore a bordo" width="1248" height="832" loading="lazy" decoding="async">
+    <figcaption>La prova in mare: manovre, ormeggio e navigazione davanti all'esaminatore</figcaption>
+  </figure>
+
   <p class="seo-lead">Il limite delle 12 miglia copre la gran parte delle uscite in giornata e delle rotte costiere del Mediterraneo. Per chi vuole spingersi oltre serve l'abilitazione senza limiti, disponibile nello stesso catalogo.</p>
   <h3 class="seo-h3">Requisiti e documenti</h3>
   <ul class="seo-list">
